@@ -22,5 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "VLSC Live Text Scanner"
+rootProject.name = "KiemTra_DinhKy_2500116096"
 include(":app")
